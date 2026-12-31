@@ -72,8 +72,8 @@ function loadImage(name) {
       console.warn(`Missing assets/${name}.png, using an emoji instead`);
       resolve();
     };
-    img.src = `assets/${name}.png`;
-    img.src = `assets/${name}.png`;
+    img.src = `${name}.png`;
+    });
 }
 
 function beep(from, to, length = 0.15, type = "square") {
