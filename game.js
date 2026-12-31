@@ -73,7 +73,7 @@ function loadImage(name) {
       resolve();
     };
     img.src = `assets/${name}.png`;
-  });
+    img.src = `assets/${name}.png`;
 }
 
 function beep(from, to, length = 0.15, type = "square") {
